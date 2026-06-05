@@ -1,0 +1,12 @@
+[server]
+host = "127.0.0.1"
+port = 8787
+
+[api]
+key = "your-api-key-here"
+timeout = 30
+base_url = "https://api.example.com"
+
+[models]
+available = ["model-a", "model-b"]
+default = "model-a"
