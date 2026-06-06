@@ -10,3 +10,25 @@ base_url = "https://api.example.com"
 [models]
 available = ["model-a", "model-b"]
 default = "model-a"
+
+[model_properties."model-a"]
+context_window = 128000
+max_output_tokens = 16384
+supports_tool_calls = true
+supports_parallel_tool_calls = false
+supports_reasoning = false
+supports_reasoning_summaries = false
+supports_json_output = true
+supports_context_caching = false
+input_modalities = ["text"]
+
+[model_properties."model-b"]
+context_window = 256000
+max_output_tokens = 32768
+supports_tool_calls = false
+supports_parallel_tool_calls = false
+supports_reasoning = false
+supports_reasoning_summaries = false
+supports_json_output = false
+supports_context_caching = false
+input_modalities = ["text"]
